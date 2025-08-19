@@ -1,0 +1,37 @@
+
+
+def calculator():
+    try:
+       
+        num1 = float(input("Enter first number: "))
+        num2 = float(input("Enter second number: "))
+
+     
+        operator = input("Enter operation (+, -, *, /, %, **): ")
+
+        if operator == '+':
+            result = num1 + num2
+        elif operator == '-':
+            result = num1 - num2
+        elif operator == '*':
+            result = num1 * num2
+        elif operator == '/':
+            if num2 == 0:
+                result = "Error! Division by zero."
+            else:
+                result = num1 / num2
+        elif operator == '%':
+            result = num1 % num2
+        elif operator == '**':
+            result = num1 ** num2
+        else:
+            result = "Unsupported operator!"
+
+        print("Result:", result)
+
+    except ValueError:
+        print("Invalid input! Please enter numbers only.")
+
+
+calculator()
+    
